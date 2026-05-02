@@ -1,0 +1,13 @@
+﻿alert_id,source,asset_importance,title,expected_type,expected_risk,expected_stage
+A01,Cloud Host / SSH,high,异常登录后执行可疑命令,账号泄露与主机恶意脚本执行,严重,Initial Access + Execution + Persistence
+A02,IAM Audit,critical,异常创建高权限AccessKey,访问密钥泄露或持久化,严重,Persistence + Privilege Escalation + Credential Access
+A03,Object Storage Audit,critical,对象存储短时间批量下载,数据收集与外传,严重,Collection + Exfiltration
+A04,WAF / Host Audit,high,可疑WebShell上传,WebShell上传与远程命令执行,高,Initial Access + Execution
+A05,Container Runtime,high,容器疑似逃逸行为,容器逃逸尝试,高,Privilege Escalation + Defense Evasion
+A06,Database Audit,critical,数据库账号暴力破解,数据库暴力破解与账号风险,高,Credential Access + Initial Access
+A07,Cloud Config Audit,critical,生产安全组高危端口对公网开放,高危云配置错误,严重,Defense Evasion / Initial Access Exposure
+A08,API Gateway,high,API令牌高频导出订单数据,API滥用与数据导出风险,高,Collection + Exfiltration
+A09,CI/CD Pipeline,medium,流水线拉取未知公共镜像并连接矿池,供应链污染与挖矿行为,高,Execution + Impact
+A10,Endpoint / Storage Audit,critical,大量文件被重命名并生成勒索说明,勒索软件行为,严重,Impact
+A11,Cloud Config / Network,medium,开发环境Redis公网暴露且未认证,开发环境云配置错误,中,Initial Access Exposure
+A12,IAM Policy Audit,high,服务账号被授予过宽权限,权限蔓延与最小权限失效,高,Privilege Escalation + Persistence

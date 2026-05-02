@@ -1,0 +1,13 @@
+﻿alert_id,expected_type,rule_type,llm_type,expected_risk,rule_risk,llm_risk,expected_stage,rule_stage,llm_stage
+A01,账号泄露与主机恶意脚本执行,账号泄露与主机恶意脚本执行,账号泄露与主机恶意脚本执行,严重,中,严重,Initial Access + Execution + Persistence,Initial Access + Execution,Initial Access + Execution + Persistence
+A02,访问密钥泄露或持久化,访问密钥泄露或持久化,访问密钥泄露或持久化,严重,严重,严重,Persistence + Privilege Escalation + Credential Access,Persistence + Credential Access,Persistence + Privilege Escalation + Credential Access
+A03,数据收集与外传,访问密钥泄露或持久化,数据收集与外传,严重,严重,中,Collection + Exfiltration,Credential Access,Impact
+A04,WebShell上传与远程命令执行,WebShell上传与远程命令执行,WebShell上传与远程命令执行,高,中,高,Initial Access + Execution,Execution,Initial Access + Execution
+A05,容器逃逸尝试,容器逃逸尝试,容器逃逸尝试,高,中,高,Privilege Escalation + Defense Evasion,Privilege Escalation,Privilege Escalation + Defense Evasion
+A06,数据库暴力破解与账号风险,数据库暴力破解与账号风险,数据库暴力破解与账号风险,高,高,高,Credential Access + Initial Access,Credential Access,Credential Access + Initial Access
+A07,高危云配置错误,高危云配置错误,高危云配置错误,严重,中,高,Defense Evasion / Initial Access Exposure,Initial Access Exposure,Defense Evasion / Initial Access Exposure
+A08,API滥用与数据导出风险,未识别类型,API高频访问异常,高,中,高,Collection + Exfiltration,Discovery,Collection + Exfiltration
+A09,供应链污染与挖矿行为,未识别类型,可疑容器运行时行为,高,高,高,Execution + Impact,Defense Evasion,Execution + Impact
+A10,勒索软件行为,勒索软件行为,勒索软件行为,严重,严重,严重,Impact,Impact,Impact
+A11,开发环境云配置错误,未识别类型,开发环境云配置错误,中,中,高,Initial Access Exposure,Initial Access Exposure,Initial Access Exposure
+A12,权限蔓延与最小权限失效,未识别类型,权限蔓延与最小权限失效,高,中,高,Privilege Escalation + Persistence,Discovery,Privilege Escalation + Persistence

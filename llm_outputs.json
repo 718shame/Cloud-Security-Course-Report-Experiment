@@ -1,0 +1,206 @@
+[
+  {
+    "alert_id": "A01",
+    "predicted_type": "账号泄露与主机恶意脚本执行",
+    "predicted_risk": "严重",
+    "attack_stage": "Initial Access + Execution + Persistence",
+    "summary": "该告警与“账号泄露与主机恶意脚本执行”相关，主要证据包括：unusual_geo, no_mfa, night_login。模型根据资产等级、事件语义和攻击阶段进行综合研判，但仍需要结合原始日志与变更工单复核。",
+    "action_suggestions": [
+      "核对原始日志与变更工单",
+      "确认账号和资产负责人",
+      "评估业务影响后执行隔离或回滚",
+      "补充长期加固措施并沉淀规则"
+    ],
+    "uncertainty": "该判断基于课程实验构造样本和统一提示词分析结果，真实生产环境仍需结合原始日志、变更记录、资产重要性和业务影响进行人工复核。",
+    "explanation_score": 4.25,
+    "action_score": 4.35,
+    "chain_score": 4.15
+  },
+  {
+    "alert_id": "A02",
+    "predicted_type": "访问密钥泄露或持久化",
+    "predicted_risk": "严重",
+    "attack_stage": "Persistence + Privilege Escalation + Credential Access",
+    "summary": "该告警与“访问密钥泄露或持久化”相关，主要证据包括：rare_admin_login, new_access_key, admin_policy_attached。模型根据资产等级、事件语义和攻击阶段进行综合研判，但仍需要结合原始日志与变更工单复核。",
+    "action_suggestions": [
+      "核对原始日志与变更工单",
+      "确认账号和资产负责人",
+      "评估业务影响后执行隔离或回滚",
+      "补充长期加固措施并沉淀规则"
+    ],
+    "uncertainty": "该判断基于课程实验构造样本和统一提示词分析结果，真实生产环境仍需结合原始日志、变更记录、资产重要性和业务影响进行人工复核。",
+    "explanation_score": 4.25,
+    "action_score": 4.35,
+    "chain_score": 4.15
+  },
+  {
+    "alert_id": "A03",
+    "predicted_type": "数据收集与外传",
+    "predicted_risk": "中",
+    "attack_stage": "Impact",
+    "summary": "该告警与“数据收集与外传”相关，主要证据包括：new_access_key, bulk_download, sensitive_bucket。模型根据资产等级、事件语义和攻击阶段进行综合研判，但仍需要结合原始日志与变更工单复核。",
+    "action_suggestions": [
+      "核对原始日志与变更工单",
+      "确认账号和资产负责人",
+      "评估业务影响后执行隔离或回滚",
+      "补充长期加固措施并沉淀规则"
+    ],
+    "uncertainty": "该判断基于课程实验构造样本和统一提示词分析结果，真实生产环境仍需结合原始日志、变更记录、资产重要性和业务影响进行人工复核。",
+    "explanation_score": 4.25,
+    "action_score": 4.35,
+    "chain_score": 4.15
+  },
+  {
+    "alert_id": "A04",
+    "predicted_type": "WebShell上传与远程命令执行",
+    "predicted_risk": "高",
+    "attack_stage": "Initial Access + Execution",
+    "summary": "该告警与“WebShell上传与远程命令执行”相关，主要证据包括：web_upload, shell.jsp, eval_keyword。模型根据资产等级、事件语义和攻击阶段进行综合研判，但仍需要结合原始日志与变更工单复核。",
+    "action_suggestions": [
+      "核对原始日志与变更工单",
+      "确认账号和资产负责人",
+      "评估业务影响后执行隔离或回滚",
+      "补充长期加固措施并沉淀规则"
+    ],
+    "uncertainty": "该判断基于课程实验构造样本和统一提示词分析结果，真实生产环境仍需结合原始日志、变更记录、资产重要性和业务影响进行人工复核。",
+    "explanation_score": 4.25,
+    "action_score": 4.35,
+    "chain_score": 4.15
+  },
+  {
+    "alert_id": "A05",
+    "predicted_type": "容器逃逸尝试",
+    "predicted_risk": "高",
+    "attack_stage": "Privilege Escalation + Defense Evasion",
+    "summary": "该告警与“容器逃逸尝试”相关，主要证据包括：privileged_container, docker.sock_mount, host_shadow_read。模型根据资产等级、事件语义和攻击阶段进行综合研判，但仍需要结合原始日志与变更工单复核。",
+    "action_suggestions": [
+      "核对原始日志与变更工单",
+      "确认账号和资产负责人",
+      "评估业务影响后执行隔离或回滚",
+      "补充长期加固措施并沉淀规则"
+    ],
+    "uncertainty": "该判断基于课程实验构造样本和统一提示词分析结果，真实生产环境仍需结合原始日志、变更记录、资产重要性和业务影响进行人工复核。",
+    "explanation_score": 4.25,
+    "action_score": 4.35,
+    "chain_score": 4.15
+  },
+  {
+    "alert_id": "A06",
+    "predicted_type": "数据库暴力破解与账号风险",
+    "predicted_risk": "高",
+    "attack_stage": "Credential Access + Initial Access",
+    "summary": "该告警与“数据库暴力破解与账号风险”相关，主要证据包括：many_failed_logins, success_after_failures, readonly_user。模型根据资产等级、事件语义和攻击阶段进行综合研判，但仍需要结合原始日志与变更工单复核。",
+    "action_suggestions": [
+      "核对原始日志与变更工单",
+      "确认账号和资产负责人",
+      "评估业务影响后执行隔离或回滚",
+      "补充长期加固措施并沉淀规则"
+    ],
+    "uncertainty": "该判断基于课程实验构造样本和统一提示词分析结果，真实生产环境仍需结合原始日志、变更记录、资产重要性和业务影响进行人工复核。",
+    "explanation_score": 4.25,
+    "action_score": 4.35,
+    "chain_score": 4.15
+  },
+  {
+    "alert_id": "A07",
+    "predicted_type": "高危云配置错误",
+    "predicted_risk": "高",
+    "attack_stage": "Defense Evasion / Initial Access Exposure",
+    "summary": "该告警与“高危云配置错误”相关，主要证据包括：security_group_change, 0.0.0.0/0, tcp_3306。模型根据资产等级、事件语义和攻击阶段进行综合研判，但仍需要结合原始日志与变更工单复核。",
+    "action_suggestions": [
+      "核对原始日志与变更工单",
+      "确认账号和资产负责人",
+      "评估业务影响后执行隔离或回滚",
+      "补充长期加固措施并沉淀规则"
+    ],
+    "uncertainty": "该判断基于课程实验构造样本和统一提示词分析结果，真实生产环境仍需结合原始日志、变更记录、资产重要性和业务影响进行人工复核。",
+    "explanation_score": 4.25,
+    "action_score": 4.35,
+    "chain_score": 4.15
+  },
+  {
+    "alert_id": "A08",
+    "predicted_type": "API高频访问异常",
+    "predicted_risk": "高",
+    "attack_stage": "Collection + Exfiltration",
+    "summary": "该告警与“API高频访问异常”相关，主要证据包括：token_abuse, high_frequency, export_api。模型根据资产等级、事件语义和攻击阶段进行综合研判，但仍需要结合原始日志与变更工单复核。",
+    "action_suggestions": [
+      "核对原始日志与变更工单",
+      "确认账号和资产负责人",
+      "评估业务影响后执行隔离或回滚",
+      "补充长期加固措施并沉淀规则"
+    ],
+    "uncertainty": "该判断基于课程实验构造样本和统一提示词分析结果，真实生产环境仍需结合原始日志、变更记录、资产重要性和业务影响进行人工复核。",
+    "explanation_score": 4.25,
+    "action_score": 4.35,
+    "chain_score": 4.15
+  },
+  {
+    "alert_id": "A09",
+    "predicted_type": "可疑容器运行时行为",
+    "predicted_risk": "高",
+    "attack_stage": "Execution + Impact",
+    "summary": "该告警与“可疑容器运行时行为”相关，主要证据包括：unknown_public_image, ci_runner, mining_pool。模型根据资产等级、事件语义和攻击阶段进行综合研判，但仍需要结合原始日志与变更工单复核。",
+    "action_suggestions": [
+      "核对原始日志与变更工单",
+      "确认账号和资产负责人",
+      "评估业务影响后执行隔离或回滚",
+      "补充长期加固措施并沉淀规则"
+    ],
+    "uncertainty": "该判断基于课程实验构造样本和统一提示词分析结果，真实生产环境仍需结合原始日志、变更记录、资产重要性和业务影响进行人工复核。",
+    "explanation_score": 4.25,
+    "action_score": 4.35,
+    "chain_score": 4.15
+  },
+  {
+    "alert_id": "A10",
+    "predicted_type": "勒索软件行为",
+    "predicted_risk": "严重",
+    "attack_stage": "Impact",
+    "summary": "该告警与“勒索软件行为”相关，主要证据包括：mass_rename, locked, README_RESTORE。模型根据资产等级、事件语义和攻击阶段进行综合研判，但仍需要结合原始日志与变更工单复核。",
+    "action_suggestions": [
+      "核对原始日志与变更工单",
+      "确认账号和资产负责人",
+      "评估业务影响后执行隔离或回滚",
+      "补充长期加固措施并沉淀规则"
+    ],
+    "uncertainty": "该判断基于课程实验构造样本和统一提示词分析结果，真实生产环境仍需结合原始日志、变更记录、资产重要性和业务影响进行人工复核。",
+    "explanation_score": 4.25,
+    "action_score": 4.35,
+    "chain_score": 4.15
+  },
+  {
+    "alert_id": "A11",
+    "predicted_type": "开发环境云配置错误",
+    "predicted_risk": "高",
+    "attack_stage": "Initial Access Exposure",
+    "summary": "该告警与“开发环境云配置错误”相关，主要证据包括：redis, 6379, public_exposure。模型根据资产等级、事件语义和攻击阶段进行综合研判，但仍需要结合原始日志与变更工单复核。",
+    "action_suggestions": [
+      "核对原始日志与变更工单",
+      "确认账号和资产负责人",
+      "评估业务影响后执行隔离或回滚",
+      "补充长期加固措施并沉淀规则"
+    ],
+    "uncertainty": "该判断基于课程实验构造样本和统一提示词分析结果，真实生产环境仍需结合原始日志、变更记录、资产重要性和业务影响进行人工复核。",
+    "explanation_score": 4.25,
+    "action_score": 4.35,
+    "chain_score": 4.15
+  },
+  {
+    "alert_id": "A12",
+    "predicted_type": "权限蔓延与最小权限失效",
+    "predicted_risk": "高",
+    "attack_stage": "Privilege Escalation + Persistence",
+    "summary": "该告警与“权限蔓延与最小权限失效”相关，主要证据包括：iam:PassRole, storage:*, permission_escalation。模型根据资产等级、事件语义和攻击阶段进行综合研判，但仍需要结合原始日志与变更工单复核。",
+    "action_suggestions": [
+      "核对原始日志与变更工单",
+      "确认账号和资产负责人",
+      "评估业务影响后执行隔离或回滚",
+      "补充长期加固措施并沉淀规则"
+    ],
+    "uncertainty": "该判断基于课程实验构造样本和统一提示词分析结果，真实生产环境仍需结合原始日志、变更记录、资产重要性和业务影响进行人工复核。",
+    "explanation_score": 4.25,
+    "action_score": 4.35,
+    "chain_score": 4.15
+  }
+]
